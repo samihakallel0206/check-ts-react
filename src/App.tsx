@@ -1,6 +1,8 @@
 import React from 'react';
 import logo from './logo.svg';
 import './App.css';
+import Greeting from './components/Greeting';
+import Counter from './components/Counter';
 
 function App() {
   return (
@@ -10,6 +12,11 @@ function App() {
         <p>
           Edit <code>src/App.tsx</code> and save to reload.
         </p>
+        {/* composant Appelés */}
+        <div style={{border:"2px solid white", padding:"50px", borderRadius:"20px"}}>
+          <Greeting name="Samiha" />
+          <Counter/>
+        </div>
         <a
           className="App-link"
           href="https://reactjs.org"
